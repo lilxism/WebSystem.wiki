@@ -24,7 +24,7 @@ Based on [PM-30](https://youtrack.ipserverone.net/issue/PM-30)
 * dns_hosting_plan_detail 
   * hpd_hostingType (primary key) - free/standard/premium
   * hpd_recordLimit 
-  * hpd_rate - RM0.14 per day
+  * hpd_rate - money perday
 ```
 ```
 * dns_hosting_plan
