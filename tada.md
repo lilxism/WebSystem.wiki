@@ -103,6 +103,7 @@ Phase 2:
 * Email templates
   - Free DNS Hosting service status change to Pending Termination
   - Actual termination of Free DNS Hosting service
+  - Announcement for existing DNS hosting customers
 * DNS Hosting Pricing
 * Update to the implementation of the special features
 * Need to determine how many records our existing customers are using, and that becomes the standard plan
